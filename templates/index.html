@@ -1,0 +1,30 @@
+<html>
+
+<head>
+    <title>URL Based Article Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>URL Based Article Summarizer</h1>
+
+    <form action="/summarize" method="POST">
+
+        <input
+            type="text"
+            name="url"
+            placeholder="Paste Article URL Here"
+            required>
+
+        <br><br>
+
+        <button type="submit">
+            Summarize
+        </button>
+
+    </form>
+
+</body>
+
+</html>

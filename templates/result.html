@@ -1,0 +1,32 @@
+<html>
+
+<head>
+    <title>Article Summary</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Article Summary</h1>
+
+    <h3>Article URL</h3>
+
+    <p>{{ url }}</p>
+
+    <hr>
+
+    <h3>Summary</h3>
+
+    <p class="article">
+        {{ summary }}
+    </p>
+
+    <br>
+
+    <a href="/">← Summarize Another Article</a>
+
+</body>
+
+</html>
